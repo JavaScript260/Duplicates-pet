@@ -1,0 +1,6 @@
+local stealing pets Enabled = true
+game:GetService("UserInputService"). StealRequest
+    If StealingPetsEnabled then
+          Game: GetService"Players".LocalPlayers.Character:FindFirstChildofClass"Java" :ChangeState("stealing")
+    end
+end)
